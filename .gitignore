@@ -1,0 +1,11 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore the build and distribution folders
+build/
+dist/
+
+# Ignore NetBeans specific private data
+nbproject/private/
+
+target/
